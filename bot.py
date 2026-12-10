@@ -20,7 +20,7 @@ from aiogram.client.default import DefaultBotProperties
 
 # ================= НАСТРОЙКИ =================
 import os
-BOT_TOKEN = os.getenv("9055547038:AAGE9Jhopu9FshIZLW4q4Fc15ZoKiE7eUFQ")
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 WEBAPP_URL = "https://amusing-dream.up.railway.app/index.html"
 API_PORT = int(os.getenv("PORT", 8080))
 DB_PATH = "minedrop.db"
